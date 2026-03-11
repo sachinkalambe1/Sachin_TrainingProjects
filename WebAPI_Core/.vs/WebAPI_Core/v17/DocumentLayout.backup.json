@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|c:\\users\\badri\\desktop\\project folder\\assignments\\10_03_2026\\webapi_core\\webapi_core\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|solutionrelative:webapi_core\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|c:\\users\\badri\\desktop\\project folder\\assignments\\10_03_2026\\webapi_core\\webapi_core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|solutionrelative:webapi_core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Migrations\\20260310192102_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebAPI_Core\\Migrations\\20260310192102_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|c:\\users\\badri\\desktop\\project folder\\assignments\\10_03_2026\\webapi_core\\webapi_core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|solutionrelative:webapi_core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|c:\\users\\badri\\desktop\\project folder\\assignments\\10_03_2026\\webapi_core\\webapi_core\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|solutionrelative:webapi_core\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|c:\\users\\badri\\desktop\\project folder\\assignments\\10_03_2026\\webapi_core\\webapi_core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|solutionrelative:webapi_core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|c:\\users\\badri\\desktop\\project folder\\assignments\\10_03_2026\\webapi_core\\webapi_core\\webapi_core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C8EB2390-AAA6-4BC6-84BC-0433A81AE650}|WebAPI_Core\\WebAPI_Core.csproj|solutionrelative:webapi_core\\webapi_core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebAPI_Core\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebAPI_Core\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T19:37:09.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260310192102_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Migrations\\20260310192102_InitialCreate.cs",
+              "RelativeDocumentMoniker": "WebAPI_Core\\Migrations\\20260310192102_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Migrations\\20260310192102_InitialCreate.cs",
+              "RelativeToolTip": "WebAPI_Core\\Migrations\\20260310192102_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T19:21:02.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\appsettings.json",
+              "RelativeDocumentMoniker": "WebAPI_Core\\appsettings.json",
+              "ToolTip": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\appsettings.json",
+              "RelativeToolTip": "WebAPI_Core\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T19:19:44.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPI_Core\\Program.cs",
+              "ToolTip": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Program.cs",
+              "RelativeToolTip": "WebAPI_Core\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T19:19:26.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebAPI_Core\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WebAPI_Core\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T19:17:52.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "WebAPI_Core\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\Model\\Product.cs",
+              "RelativeToolTip": "WebAPI_Core\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T19:17:14.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WebAPI_Core",
+              "DocumentMoniker": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\WebAPI_Core.csproj",
+              "RelativeDocumentMoniker": "WebAPI_Core\\WebAPI_Core.csproj",
+              "ToolTip": "C:\\Users\\Badri\\Desktop\\Project Folder\\Assignments\\10_03_2026\\WebAPI_Core\\WebAPI_Core\\WebAPI_Core.csproj",
+              "RelativeToolTip": "WebAPI_Core\\WebAPI_Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-10T19:16:54.61Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
